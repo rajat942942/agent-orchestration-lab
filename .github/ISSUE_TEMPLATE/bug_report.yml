@@ -1,0 +1,25 @@
+name: Bug report
+description: Report a reproducible issue in a bounded orchestration example.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: Include minimal planner/tool functions, command, and observed output.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Safety boundary
+      options:
+        - label: Reproduction uses no real credentials or irreversible external actions.
+          required: true
